@@ -1,0 +1,39 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/user_dashboard}
+    username: ${SPRING_DATASOURCE_USERNAME:dashboard}
+    password: ${SPRING_DATASOURCE_PASSWORD:dashboard}
+    hikari:
+      initialization-fail-timeout: 60000
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+  sql:
+    init:
+      mode: never
+
+server:
+  port: ${PORT:8080}
+
+vaadin:
+  launch-browser: false
+  allowed-packages: com.vaadin,org.vaadin,com.github.mvysny.karibudsl,com.example.dashboard
+  devmode:
+    gizmo:
+      enabled: false
+
+app:
+  admin:
+    email: ${APP_ADMIN_EMAIL:admin@example.com}
+    password: ${APP_ADMIN_PASSWORD:admin}
+  user:
+    email: ${APP_USER_EMAIL:user@example.com}
+    password: ${APP_USER_PASSWORD:user}

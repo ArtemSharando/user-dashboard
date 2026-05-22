@@ -1,0 +1,172 @@
+:host {
+  --lumo-primary-color: #246bfe;
+  --lumo-error-color: #bd2a2a;
+}
+
+.login-view {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f5f7fb;
+}
+
+.login-panel {
+  width: fit-content !important;
+  min-width: 360px;
+  max-width: calc(100vw - 32px);
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #dfe5ef;
+  border-radius: 8px;
+  box-shadow: 0 12px 34px rgba(37, 47, 74, 0.12);
+}
+
+.login-panel h1 {
+  width: 100%;
+  text-align: center;
+}
+
+.credentials-list {
+  width: auto !important;
+  align-self: center;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+  text-align: center;
+  margin-inline: auto;
+}
+
+.login-field {
+  width: min(100%, 320px);
+  align-self: center;
+}
+
+.credentials-row {
+  flex: 0 1 auto;
+  min-width: 0;
+  width: auto !important;
+  padding: 6px 0;
+  border-top: 0;
+  justify-content: center;
+  align-items: center;
+  margin-inline: auto;
+}
+
+.credentials-text {
+  display: grid;
+  gap: 3px;
+  color: #536072;
+  font-size: 0.92rem;
+  justify-items: center;
+}
+
+.credentials-role {
+  color: #1f2937;
+  font-weight: 700;
+}
+
+.credentials-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.credentials-use {
+  min-width: 0;
+  height: 24px;
+  padding: 0 8px;
+  font-size: 0.82rem;
+}
+
+.login-submit {
+  align-self: center;
+  min-width: 150px;
+  height: 42px;
+  font-size: 1rem;
+}
+
+@media (max-width: 520px) {
+  .credentials-list {
+    flex-wrap: wrap;
+  }
+
+  .credentials-row {
+    flex-basis: 100%;
+  }
+}
+
+.dashboard-view {
+  min-height: 100vh;
+  background: #f7f8fb;
+}
+
+.dashboard-shell {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.top-bar,
+.toolbar,
+.pagination {
+  width: 100%;
+  align-items: center;
+}
+
+.top-bar {
+  justify-content: space-between;
+}
+
+.current-user {
+  color: #536072;
+  margin-left: auto;
+}
+
+.pagination {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  justify-content: stretch;
+  padding-top: 4px;
+  padding-bottom: 0;
+  min-height: 42px;
+}
+
+.pagination-controls {
+  grid-column: 2;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination-arrow {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0;
+}
+
+.pagination-arrow vaadin-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.pagination > vaadin-select {
+  grid-column: 3;
+  justify-self: start;
+}
+
+.rows-select {
+  width: 96px;
+}
+
+.rows-select::part(input-field) {
+  min-height: 36px;
+}
+
+.user-grid {
+  width: 100%;
+  min-height: 680px;
+  background: #ffffff;
+  border: 1px solid #dfe5ef;
+}

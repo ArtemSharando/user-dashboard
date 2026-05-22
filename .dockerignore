@@ -1,0 +1,12 @@
+.gradle
+.idea
+build
+node_modules
+package-lock.json
+package.json
+vite.config.*
+types.d.ts
+tsconfig.json
+target
+postgres-data
+*.iml
